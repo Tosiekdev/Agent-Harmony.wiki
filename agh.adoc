@@ -1,0 +1,37 @@
+[#agh]
+= agh
+:relfileprefix: 
+:mrdocs:
+
+== Types
+
+[cols=2]
+|===
+| Name
+| Description
+| xref:agh/ContinuousSpace-03.adoc[`ContinuousSpace`] 
+| Representation of two&hyphen;dimensional continuous field&period;
+| xref:agh/ContinuousSpace-04.adoc[`ContinuousSpace`] 
+| Representation of two&hyphen;dimensional continuous field&period;
+| xref:agh/Edge.adoc[`Edge`] 
+| 
+| xref:agh/EdgeOptions.adoc[`EdgeOptions`] 
+| 
+| xref:agh/Hash.adoc[`Hash`] 
+| 
+| xref:agh/MultiagentField-02.adoc[`MultiagentField`] 
+| Representation of two&hyphen;dimensional grid&period; It allows storage of the multiple agents in one cell&period;
+| xref:agh/MultiagentField-03.adoc[`MultiagentField`] 
+| Representation of two&hyphen;dimensional grid&period; It allows storage of the multiple agents in one cell&period;
+| xref:agh/Network.adoc[`Network`] 
+| Class template which aims to represent graphs&period; Both directed and undirected&period; It imposes only small requirements for the type of nodes and type of edges&apos; labels&period; If there is more than one connection between two nodes, then they have to have different label&period;
+| xref:agh/ValueLayer.adoc[`ValueLayer`] 
+| Represents two&hyphen;dimensional grid for storing space attributes&period; It poses two arrays&colon; one to modify values, and the second one to read them&period;
+| xref:agh/IntValueLayer.adoc[`IntValueLayer`] 
+| 
+| xref:agh/RealValueLayer.adoc[`RealValueLayer`] 
+| 
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#
