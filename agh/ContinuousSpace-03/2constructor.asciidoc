@@ -7,7 +7,7 @@ Creates empty space that has specified attributes&period;
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space/ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
