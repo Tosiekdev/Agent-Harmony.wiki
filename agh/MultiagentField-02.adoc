@@ -1,0 +1,86 @@
+[#agh-MultiagentField-02]
+= xref:agh.adoc[agh]::MultiagentField
+:relfileprefix: ../
+:mrdocs:
+
+Representation of two&hyphen;dimensional grid&period; It allows storage of the multiple agents in one cell&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+class MultiagentField;
+----
+
+== Types
+
+[cols=2]
+|===
+| Name
+| Description
+| xref:agh/MultiagentField-02/AgentT.adoc[`AgentT`] 
+| Type of the stored agent&period;
+| xref:agh/MultiagentField-02/GridT.adoc[`GridT`] 
+| Type of the grid&period;
+| xref:agh/MultiagentField-02/SquareT.adoc[`SquareT`] 
+| Type of the cell&period;
+|===
+
+== Member Functions
+
+[cols=2]
+|===
+| Name
+| Description
+| xref:agh/MultiagentField-02/2constructor-05.adoc[`MultiagentField`]         [.small]#[constructor]#
+| Constructors
+| xref:agh/MultiagentField-02/addAgent.adoc[`addAgent`] 
+| Adds agent on the field at specified position&period;It sets pos attribute of the added agent to the specified position&period;
+| xref:agh/MultiagentField-02/agentCount.adoc[`agentCount`] 
+| Get agent count at the given position&period;
+| xref:agh/MultiagentField-02/apply.adoc[`apply`] 
+| Calls specified function for every agent on the grid&period;
+| xref:agh/MultiagentField-02/getAgents-02.adoc[`getAgents`] 
+| Gets all agents present at the given position&period; Returns empty vector if there is no agent at given position&period;
+| xref:agh/MultiagentField-02/getEmpty.adoc[`getEmpty`] 
+| Gets all empty cells of the grid&period;
+| xref:agh/MultiagentField-02/getHeight.adoc[`getHeight`] 
+| Gets height of the grid&period; Equivalent to the maximum y coordinate plus one&period;
+| xref:agh/MultiagentField-02/getNeighborhood.adoc[`getNeighborhood`] 
+| 
+| xref:agh/MultiagentField-02/getNeighbors.adoc[`getNeighbors`] 
+| Get agents neighboring (according to the specified criteria) the chosen central point&period;
+| xref:agh/MultiagentField-02/getWidth.adoc[`getWidth`] 
+| Gets with of the grid&period; Equivalent to the maximum x coordinate plus one&period;
+| xref:agh/MultiagentField-02/isEmpty.adoc[`isEmpty`] 
+| Checks if the cell at the given position is empty&period;
+| xref:agh/MultiagentField-02/isToroidal.adoc[`isToroidal`] 
+| Checks if grid is wrapped (top edge is connected with bottom edge, and left edge is connected with right edge)&period;
+| xref:agh/MultiagentField-02/moveAgent.adoc[`moveAgent`] 
+| Moves agent to the specified location&period; If agent wasn&apos;t present on the field it is added&period; It modifies value of the pos attribute of the agent&period;
+| xref:agh/MultiagentField-02/outOfBounds.adoc[`outOfBounds`] 
+| Checks if given point is beyond the grid&period;
+| xref:agh/MultiagentField-02/removeAgent.adoc[`removeAgent`] 
+| Removes specified agent from the grid&period; This modifies the value of the pos attribute of the agent&period;
+| xref:agh/MultiagentField-02/removeAgents.adoc[`removeAgents`] 
+| Removes all agents at specified grid cell&period; This modifies the value of the pos attribute of deleted agents&period;
+| xref:agh/MultiagentField-02/toToroidal.adoc[`toToroidal`] 
+| Maps the given point to the coordinates it would have if the grid were toroidal&period;
+| xref:agh/MultiagentField-02/transform.adoc[`transform`] 
+| Calls specified function for every pair (coordinates, agent) on the grid&period;
+|===
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *Agents*
+| Types of the agents to be stored in the struct&period; They must meet Positionable requirements&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

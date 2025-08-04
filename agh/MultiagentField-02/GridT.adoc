@@ -1,0 +1,18 @@
+[#agh-MultiagentField-02-GridT]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::GridT
+:relfileprefix: ../../
+:mrdocs:
+
+Type of the grid&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using GridT = std::vector&lt;xref:agh/MultiagentField-02/SquareT.adoc[SquareT]&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

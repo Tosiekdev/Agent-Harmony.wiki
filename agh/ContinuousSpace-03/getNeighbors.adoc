@@ -1,0 +1,44 @@
+[#agh-ContinuousSpace-03-getNeighbors]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::getNeighbors
+:relfileprefix: ../../
+:mrdocs:
+
+Get agents neighboring (according to the specified criteria) the chosen central point&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+std::vector&lt;xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]&lt;Agents&period;&period;&period;&gt;::xref:agh/ContinuousSpace-03/AgentT.adoc[AgentT]&gt;
+getNeighbors(
+    RealPoint pos,
+    float r,
+    bool euclidean = true,
+    bool center = false);
+----
+
+== Return Value
+
+Vector of pointers to agents neighbouring with the specified grid cell&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pos*
+| Point which neighbors we want to get&period;
+| *r*
+| Radius of the neighborhood we want to get&period;
+| *euclidean*
+| Flag indicating if we calculate distance using Euclidean distance or Chebyshev distance&period;
+| *center*
+| If set to true, also the central point will be returned&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

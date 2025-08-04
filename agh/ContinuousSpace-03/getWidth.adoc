@@ -1,0 +1,24 @@
+[#agh-ContinuousSpace-03-getWidth]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::getWidth
+:relfileprefix: ../../
+:mrdocs:
+
+Gets with of the grid&period; Equivalent to the first x coordinate which is out of bounds&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+float
+getWidth() const;
+----
+
+== Return Value
+
+Width of the grid&period;
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

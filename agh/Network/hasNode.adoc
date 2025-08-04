@@ -1,0 +1,33 @@
+[#agh-Network-hasNode]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::hasNode
+:relfileprefix: ../../
+:mrdocs:
+
+Checks if given node is present in the network&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+bool
+hasNode(N const& node);
+----
+
+== Return Value
+
+True if node equivalent to passed is present in the network, false otherwise&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *node*
+| Node to check if is in the network&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

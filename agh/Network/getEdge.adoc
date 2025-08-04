@@ -1,0 +1,38 @@
+[#agh-Network-getEdge]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::getEdge
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+xref:agh/Network/CEdgePtr.adoc[CEdgePtr]
+getEdge(
+    N const& from,
+    N const& to,
+    L label);
+----
+
+== Return Value
+
+Optional pointer to the const found edge&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *from*
+| Source node of the edge&period;
+| *to*
+| End node of the edge&period;
+| *label*
+| Label of the edge&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

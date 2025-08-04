@@ -1,0 +1,18 @@
+[#agh-Network-CEdgePtr]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::CEdgePtr
+:relfileprefix: ../../
+:mrdocs:
+
+Pointer type to a constant edge&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using CEdgePtr = xref:agh/Network/EdgeT.adoc[EdgeT] const*;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

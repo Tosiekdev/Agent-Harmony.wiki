@@ -1,0 +1,18 @@
+[#agh-Network-EdgeT]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::EdgeT
+:relfileprefix: ../../
+:mrdocs:
+
+Type of the edge&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using EdgeT = xref:agh/Edge.adoc[Edge]&lt;N, L&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

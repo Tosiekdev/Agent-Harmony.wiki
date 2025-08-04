@@ -1,0 +1,71 @@
+[#agh-Edge-2constructor-01c]
+= xref:agh.adoc[agh]::xref:agh/Edge.adoc[Edge]::Edge
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopses
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+xref:agh/Edge/2constructor-0a.adoc[Edge](
+    xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
+    xref:agh/Edge/NodeIter.adoc[NodeIter] toNode);
+----
+
+[.small]#xref:agh/Edge/2constructor-0a.adoc[_» more&period;&period;&period;_]#
+
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+xref:agh/Edge/2constructor-064.adoc[Edge](
+    xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
+    xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
+    xref:agh/EdgeOptions.adoc[EdgeOptions]&lt;L&gt; options);
+----
+
+[.small]#xref:agh/Edge/2constructor-064.adoc[_» more&period;&period;&period;_]#
+
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+xref:agh/Edge/2constructor-06c.adoc[Edge](
+    xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
+    xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
+    double const w);
+----
+
+[.small]#xref:agh/Edge/2constructor-06c.adoc[_» more&period;&period;&period;_]#
+
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+xref:agh/Edge/2constructor-0b.adoc[Edge](
+    xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
+    xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
+    L const& l);
+----
+
+[.small]#xref:agh/Edge/2constructor-0b.adoc[_» more&period;&period;&period;_]#
+
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+xref:agh/Edge/2constructor-019.adoc[Edge](
+    xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
+    xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
+    L const& l,
+    double const w);
+----
+
+[.small]#xref:agh/Edge/2constructor-019.adoc[_» more&period;&period;&period;_]#
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

@@ -1,0 +1,24 @@
+[#agh-MultiagentField-02-getEmpty]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::getEmpty
+:relfileprefix: ../../
+:mrdocs:
+
+Gets all empty cells of the grid&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+std::vector&lt;Point&gt;
+getEmpty() const;
+----
+
+== Return Value
+
+Vector containing the coordinates of grids without an agent&period;
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

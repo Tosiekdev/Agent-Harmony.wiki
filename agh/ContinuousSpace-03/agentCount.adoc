@@ -1,0 +1,34 @@
+[#agh-ContinuousSpace-03-agentCount]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::agentCount
+:relfileprefix: ../../
+:mrdocs:
+
+Get agent count at the given position&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+size&lowbar;t
+agentCount(RealPoint p) const;
+----
+
+== Return Value
+
+Number of agent at the specified cell&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *p*
+| Point at which we want to count agents&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

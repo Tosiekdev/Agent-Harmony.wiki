@@ -1,0 +1,18 @@
+[#agh-Network-EdgeSet]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::EdgeSet
+:relfileprefix: ../../
+:mrdocs:
+
+Type of the set of edges&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using EdgeSet = std::unordered&lowbar;set&lt;xref:agh/Network/EdgeT.adoc[EdgeT]&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

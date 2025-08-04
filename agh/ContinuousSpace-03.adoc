@@ -1,0 +1,68 @@
+[#agh-ContinuousSpace-03]
+= xref:agh.adoc[agh]::ContinuousSpace
+:relfileprefix: ../
+:mrdocs:
+
+Representation of two&hyphen;dimensional continuous field&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+class ContinuousSpace;
+----
+
+== Types
+
+[cols=1]
+|===
+| Name
+| xref:agh/ContinuousSpace-03/AgentT.adoc[`AgentT`] 
+| xref:agh/ContinuousSpace-03/GridT.adoc[`GridT`] 
+| xref:agh/ContinuousSpace-03/SquareT.adoc[`SquareT`] 
+|===
+
+== Member Functions
+
+[cols=2]
+|===
+| Name
+| Description
+| xref:agh/ContinuousSpace-03/2constructor.adoc[`ContinuousSpace`]         [.small]#[constructor]#
+| Creates empty space that has specified attributes&period;
+| xref:agh/ContinuousSpace-03/addAgent.adoc[`addAgent`] 
+| Adds agent on the field at specified position&period; It sets pos attribute of the added agent to the specified position&period;
+| xref:agh/ContinuousSpace-03/agentCount.adoc[`agentCount`] 
+| Get agent count at the given position&period;
+| xref:agh/ContinuousSpace-03/apply.adoc[`apply`] 
+| Calls specified function for every agent on the field&period;
+| xref:agh/ContinuousSpace-03/getHeight.adoc[`getHeight`] 
+| Gets height of the grid&period; Equivalent to the first y coordinate which is out of bound&period;
+| xref:agh/ContinuousSpace-03/getNeighbors.adoc[`getNeighbors`] 
+| Get agents neighboring (according to the specified criteria) the chosen central point&period;
+| xref:agh/ContinuousSpace-03/getWidth.adoc[`getWidth`] 
+| Gets with of the grid&period; Equivalent to the first x coordinate which is out of bounds&period;
+| xref:agh/ContinuousSpace-03/isToroidal.adoc[`isToroidal`] 
+| Checks if grid is wrapped (top edge is connected with bottom edge, and left edge is connected with right edge)&period;
+| xref:agh/ContinuousSpace-03/moveAgent.adoc[`moveAgent`] 
+| Moves agent to the specified location&period; If agent wasn&apos;t present on the field it is added&period; It modifies value of the pos attribute of the agent&period;
+| xref:agh/ContinuousSpace-03/removeAgent.adoc[`removeAgent`] 
+| Removes specified agent from the field&period; This modifies the value of the pos attribute of the agent&period;
+| xref:agh/ContinuousSpace-03/toToroidal.adoc[`toToroidal`] 
+| Maps the given point to the coordinates it would have if the grid were toroidal&period;
+|===
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *Agents*
+| Types of the agents to be stored in the struct&period; They must meet RealPositionable requirements&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

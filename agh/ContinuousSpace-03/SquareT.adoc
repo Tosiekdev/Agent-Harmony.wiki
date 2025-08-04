@@ -1,0 +1,16 @@
+[#agh-ContinuousSpace-03-SquareT]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::SquareT
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using SquareT = std::vector&lt;xref:agh/ContinuousSpace-03/AgentT.adoc[AgentT]&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

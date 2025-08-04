@@ -1,0 +1,16 @@
+[#agh-EdgeOptions-weight]
+= xref:agh.adoc[agh]::xref:agh/EdgeOptions.adoc[EdgeOptions]::weight
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+std::optional&lt;double&gt; weight;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

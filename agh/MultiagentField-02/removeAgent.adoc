@@ -1,0 +1,41 @@
+[#agh-MultiagentField-02-removeAgent]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::removeAgent
+:relfileprefix: ../../
+:mrdocs:
+
+Removes specified agent from the grid&period; This modifies the value of the pos attribute of the agent&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;Positionable Agent&gt;
+requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; &period;&period;&period;) &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;Agent&gt;
+void
+removeAgent(Agent& agent);
+----
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *Agent*
+| Type of the agent we want to remove&period;
+|===
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *agent*
+| Agent to be removed&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

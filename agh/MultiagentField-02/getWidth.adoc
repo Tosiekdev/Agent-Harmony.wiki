@@ -1,0 +1,24 @@
+[#agh-MultiagentField-02-getWidth]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::getWidth
+:relfileprefix: ../../
+:mrdocs:
+
+Gets with of the grid&period; Equivalent to the maximum x coordinate plus one&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+int
+getWidth() const;
+----
+
+== Return Value
+
+Width of the grid&period;
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

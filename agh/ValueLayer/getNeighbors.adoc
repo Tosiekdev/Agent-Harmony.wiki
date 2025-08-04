@@ -1,0 +1,44 @@
+[#agh-ValueLayer-getNeighbors]
+= xref:agh.adoc[agh]::xref:agh/ValueLayer.adoc[ValueLayer]::getNeighbors
+:relfileprefix: ../../
+:mrdocs:
+
+Get values from the read layer, neighboring (according to the specified criteria) the chosen central point&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+std::vector&lt;T&gt;
+getNeighbors(
+    Point pos,
+    int r,
+    bool moore,
+    bool center) const;
+----
+
+== Return Value
+
+Vector of values neighbouring with the specified grid cell&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pos*
+| Point which neighbors we want to get&period;
+| *r*
+| Radius of the neighborhood we want to get&period;
+| *moore*
+| Flag indicating if we want a Moore (true), or von Neumann (false) neighborhood&period;
+| *center*
+| If set to true, also agent at the central point will be returned&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

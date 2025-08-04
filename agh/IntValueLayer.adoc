@@ -1,0 +1,16 @@
+[#agh-IntValueLayer]
+= xref:agh.adoc[agh]::IntValueLayer
+:relfileprefix: ../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using IntValueLayer = xref:agh/ValueLayer.adoc[ValueLayer]&lt;int&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

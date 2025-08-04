@@ -1,0 +1,34 @@
+[#agh-MultiagentField-02-toToroidal]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::toToroidal
+:relfileprefix: ../../
+:mrdocs:
+
+Maps the given point to the coordinates it would have if the grid were toroidal&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+Point
+toToroidal(Point p) const;
+----
+
+== Return Value
+
+Point mapped to the proper coordinates&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *p*
+| Point to be converted&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

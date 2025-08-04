@@ -1,0 +1,40 @@
+[#agh-ValueLayer-transform]
+= xref:agh.adoc[agh]::xref:agh/ValueLayer.adoc[ValueLayer]::transform
+:relfileprefix: ../../
+:mrdocs:
+
+Calls specified function for every pair (coordinates, attribute) on the write layer&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;std::invocable&lt;Point, T&&gt; F&gt;
+void
+transform(F&& f);
+----
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *F*
+| Type of the invoked function&period;
+|===
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *f*
+| Function to be invoked&period; It must be invocable with an object of type Point ana a reference to an attribute type&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

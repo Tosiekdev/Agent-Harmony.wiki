@@ -1,0 +1,39 @@
+[#agh-ContinuousSpace-03-2constructor]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::ContinuousSpace
+:relfileprefix: ../../
+:mrdocs:
+
+Creates empty space that has specified attributes&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+ContinuousSpace(
+    float const pWidth,
+    float const pHeight,
+    float const dx,
+    bool const torus = false);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pWidth*
+| Width of the space&period;
+| *pHeight*
+| Height of the space&period;
+| *dx*
+| Discretization of the space&period;
+| *torus*
+| Should space wrap&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

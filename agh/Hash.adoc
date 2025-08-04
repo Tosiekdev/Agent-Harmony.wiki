@@ -1,0 +1,25 @@
+[#agh-Hash]
+= xref:agh.adoc[agh]::Hash
+:relfileprefix: ../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;&period;&period;&sol;utilities&sol;Hash&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;Node N&gt;
+struct Hash;
+----
+
+== Member Functions
+
+[cols=1]
+|===
+| Name
+| xref:agh/Hash/operator_call.adoc[`operator()`] 
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

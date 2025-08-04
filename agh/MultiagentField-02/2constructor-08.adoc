@@ -1,0 +1,39 @@
+[#agh-MultiagentField-02-2constructor-08]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::MultiagentField
+:relfileprefix: ../../
+:mrdocs:
+
+Crates empty grid that has specified attributes&period; Additionally, it reserves requested space for agents per grid&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+MultiagentField(
+    int const pWidth,
+    int const pHeight,
+    size&lowbar;t reservation,
+    bool const torus = false);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pWidth*
+| Width of the grid&period;
+| *pHeight*
+| Height of the grid&period;
+| *reservation*
+| Number of agents per grid to reserve&period;
+| *torus*
+| Should space wrap&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

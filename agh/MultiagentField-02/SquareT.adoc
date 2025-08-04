@@ -1,0 +1,18 @@
+[#agh-MultiagentField-02-SquareT]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::SquareT
+:relfileprefix: ../../
+:mrdocs:
+
+Type of the cell&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using SquareT = std::vector&lt;xref:agh/MultiagentField-02/AgentT.adoc[AgentT]&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

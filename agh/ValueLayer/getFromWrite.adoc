@@ -1,0 +1,33 @@
+[#agh-ValueLayer-getFromWrite]
+= xref:agh.adoc[agh]::xref:agh/ValueLayer.adoc[ValueLayer]::getFromWrite
+:relfileprefix: ../../
+:mrdocs:
+
+Returns val&semi;ue stored at the given position on the write layer&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+T
+getFromWrite(Point pos) const;
+----
+
+== Return Value
+
+Value stored at given position&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pos*
+| Position to get value from&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

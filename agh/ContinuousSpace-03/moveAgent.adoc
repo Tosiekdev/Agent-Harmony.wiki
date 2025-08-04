@@ -1,0 +1,45 @@
+[#agh-ContinuousSpace-03-moveAgent]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::moveAgent
+:relfileprefix: ../../
+:mrdocs:
+
+Moves agent to the specified location&period; If agent wasn&apos;t present on the field it is added&period; It modifies value of the pos attribute of the agent&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;RealPositionable Agent&gt;
+requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; &period;&period;&period;) &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;Agent&gt;
+void
+moveAgent(
+    Agent& agent,
+    RealPoint pos);
+----
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *Agent*
+| Type of the agent we want to move&period;
+|===
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *agent*
+| Agent to be moved&period;
+| *pos*
+| Position we want to move agent to&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

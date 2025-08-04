@@ -1,0 +1,29 @@
+[#agh-Network-removeEdges]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::removeEdges
+:relfileprefix: ../../
+:mrdocs:
+
+Removes all edges starting at the given node&period; If the network is undirected it also removes edges ending in that node&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+void
+removeEdges(N const& node);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *node*
+| Source edge of the edges to remove&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

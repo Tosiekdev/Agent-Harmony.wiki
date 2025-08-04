@@ -1,0 +1,41 @@
+[#agh-ContinuousSpace-03-apply]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::apply
+:relfileprefix: ../../
+:mrdocs:
+
+Calls specified function for every agent on the field&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;typename F&gt;
+requires (std&colon;&colon;invocable&lt;F, Agents&amp;&gt; &verbar;&verbar; &period;&period;&period;)
+void
+apply(F&& f);
+----
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *F*
+| Type of the invoked function&period;
+|===
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *f*
+| Function to be invoked&period; It must be invocable with a reference to an agent&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

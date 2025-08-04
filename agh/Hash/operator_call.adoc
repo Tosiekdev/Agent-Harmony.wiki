@@ -1,0 +1,17 @@
+[#agh-Hash-operator_call]
+= xref:agh.adoc[agh]::xref:agh/Hash.adoc[Hash]::operator()
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;&period;&period;&sol;utilities&sol;Hash&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+size&lowbar;t
+operator()(std::list&lt;N&gt;::iterator const& n) const noexcept;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

@@ -1,0 +1,33 @@
+[#agh-Network-getEdges]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::getEdges
+:relfileprefix: ../../
+:mrdocs:
+
+Returns all the edges that have a source in the given node&period; For undirected networks it means that all the edges connected to that node are returned&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+xref:agh/Network.adoc[Network]&lt;N, L&gt;::xref:agh/Network/EdgeSet.adoc[EdgeSet] const&
+getEdges(N const& node) const;
+----
+
+== Return Value
+
+Reference to a constant set with all the edges starting in the given node&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *node*
+| In this node all the returned nodes have a beginning&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

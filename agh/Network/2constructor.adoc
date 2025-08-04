@@ -1,0 +1,29 @@
+[#agh-Network-2constructor]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::Network
+:relfileprefix: ../../
+:mrdocs:
+
+Creates new empty network&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+Network(bool const isDirected = false);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *isDirected*
+| Is represented graph directed&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

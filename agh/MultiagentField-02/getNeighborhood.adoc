@@ -1,0 +1,42 @@
+[#agh-MultiagentField-02-getNeighborhood]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::getNeighborhood
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+std::vector&lt;Point&gt;
+getNeighborhood(
+    Point pos,
+    int r,
+    bool moore,
+    bool center) const;
+----
+
+== Return Value
+
+Vector of points neighbouring the specified one&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pos*
+| Point which neighborhood we want to get&period;
+| *r*
+| Radius of the neighborhood&period;
+| *moore*
+| Flag indicating if we want a Moore (true), or von Neumann (false) neighborhood&period;
+| *center*
+| If set to true, also the central point will be returned&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

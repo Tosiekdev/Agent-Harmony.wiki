@@ -1,0 +1,26 @@
+[#agh-EdgeOptions]
+= xref:agh.adoc[agh]::EdgeOptions
+:relfileprefix: ../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;Label L&gt;
+struct EdgeOptions;
+----
+
+== Data Members
+
+[cols=1]
+|===
+| Name
+| xref:agh/EdgeOptions/label.adoc[`label`] 
+| xref:agh/EdgeOptions/weight.adoc[`weight`] 
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

@@ -1,0 +1,33 @@
+[#agh-ValueLayer-get]
+= xref:agh.adoc[agh]::xref:agh/ValueLayer.adoc[ValueLayer]::get
+:relfileprefix: ../../
+:mrdocs:
+
+Returns value stored at given position on the read layer&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+T
+get(Point pos) const;
+----
+
+== Return Value
+
+Value stored at given position&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pos*
+| Position to get value from&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

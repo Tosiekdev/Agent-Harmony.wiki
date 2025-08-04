@@ -1,0 +1,18 @@
+[#agh-Network-NodeIter]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::NodeIter
+:relfileprefix: ../../
+:mrdocs:
+
+Type of the node iterator&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using NodeIter = std::list&lt;N&gt;::iterator;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

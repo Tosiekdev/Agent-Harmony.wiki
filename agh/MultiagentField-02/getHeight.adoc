@@ -1,0 +1,24 @@
+[#agh-MultiagentField-02-getHeight]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::getHeight
+:relfileprefix: ../../
+:mrdocs:
+
+Gets height of the grid&period; Equivalent to the maximum y coordinate plus one&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+int
+getHeight() const;
+----
+
+== Return Value
+
+Height of the grid&period;
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

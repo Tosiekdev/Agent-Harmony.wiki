@@ -1,0 +1,39 @@
+[#agh-ValueLayer-2constructor]
+= xref:agh.adoc[agh]::xref:agh/ValueLayer.adoc[ValueLayer]::ValueLayer
+:relfileprefix: ../../
+:mrdocs:
+
+Constructs ValueLayer with specified value on both layers&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+ValueLayer(
+    int const pWidth,
+    int const pHeight,
+    bool const torus = false,
+    T const initValue = T());
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pWidth*
+| Width of the layer&period;
+| *pHeight*
+| Height of the layer&period;
+| *torus*
+| Should layer wrap&period;
+| *initValue*
+| Initial value of the read and write layers&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

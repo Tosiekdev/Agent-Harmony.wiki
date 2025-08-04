@@ -1,0 +1,19 @@
+[#agh-ValueLayer-swap]
+= xref:agh.adoc[agh]::xref:agh/ValueLayer.adoc[ValueLayer]::swap
+:relfileprefix: ../../
+:mrdocs:
+
+Swaps the write layer with the read layer&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+void
+swap();
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

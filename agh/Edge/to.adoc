@@ -1,0 +1,16 @@
+[#agh-Edge-to]
+= xref:agh.adoc[agh]::xref:agh/Edge.adoc[Edge]::to
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+xref:agh/Edge/NodeIter.adoc[NodeIter] to;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

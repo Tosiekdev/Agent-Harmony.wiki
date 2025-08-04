@@ -1,0 +1,34 @@
+[#agh-MultiagentField-02-isEmpty]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::isEmpty
+:relfileprefix: ../../
+:mrdocs:
+
+Checks if the cell at the given position is empty&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+bool
+isEmpty(Point p) const;
+----
+
+== Return Value
+
+Boolean value indicating if the specified cell is empty&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *p*
+| Position of the cell we want to check to see if it is empty&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

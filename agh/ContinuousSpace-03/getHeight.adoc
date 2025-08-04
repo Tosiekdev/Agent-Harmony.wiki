@@ -1,0 +1,24 @@
+[#agh-ContinuousSpace-03-getHeight]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::getHeight
+:relfileprefix: ../../
+:mrdocs:
+
+Gets height of the grid&period; Equivalent to the first y coordinate which is out of bound&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+float
+getHeight() const;
+----
+
+== Return Value
+
+Height of the grid&period;
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

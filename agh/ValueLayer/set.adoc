@@ -1,0 +1,33 @@
+[#agh-ValueLayer-set]
+= xref:agh.adoc[agh]::xref:agh/ValueLayer.adoc[ValueLayer]::set
+:relfileprefix: ../../
+:mrdocs:
+
+Sets specified value at the given position on the write layer&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+void
+set(
+    Point pos,
+    T value);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pos*
+| Position to set value at&period;
+| *value*
+| Value to set&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

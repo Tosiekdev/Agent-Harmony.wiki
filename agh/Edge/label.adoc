@@ -1,0 +1,16 @@
+[#agh-Edge-label]
+= xref:agh.adoc[agh]::xref:agh/Edge.adoc[Edge]::label
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+std::optional&lt;L&gt; label;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

@@ -1,0 +1,29 @@
+[#agh-Network-updateNode]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::updateNode
+:relfileprefix: ../../
+:mrdocs:
+
+Finds node equivalent to passed in the network and updates it value accordingly&period; This function makes sense only if not all attributes of the two nodes must be equal to consider those nodes equivalent&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+void
+updateNode(N const& node);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *node*
+| New value of the node&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

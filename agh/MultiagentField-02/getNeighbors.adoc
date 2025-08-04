@@ -1,0 +1,44 @@
+[#agh-MultiagentField-02-getNeighbors]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::getNeighbors
+:relfileprefix: ../../
+:mrdocs:
+
+Get agents neighboring (according to the specified criteria) the chosen central point&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+std::vector&lt;xref:agh/MultiagentField-02.adoc[MultiagentField]&lt;Agents&period;&period;&period;&gt;::xref:agh/MultiagentField-02/AgentT.adoc[AgentT]&gt;
+getNeighbors(
+    Point pos,
+    int r,
+    bool moore,
+    bool center);
+----
+
+== Return Value
+
+Vector of pointers to agents neighbouring with the specified grid cell&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *pos*
+| Point which neighbors we want to get&period;
+| *r*
+| Radius of the neighborhood we want to get&period;
+| *moore*
+| Flag indicating if we want a Moore (true), or von Neumann (false) neighborhood&period;
+| *center*
+| If set to true, also the central point will be returned&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

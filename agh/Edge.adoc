@@ -1,0 +1,51 @@
+[#agh-Edge]
+= xref:agh.adoc[agh]::Edge
+:relfileprefix: ../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;
+    Node N,
+    Label L&gt;
+requires std&colon;&colon;equality&lowbar;comparable&lt;N&gt; &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;L&gt;
+struct Edge;
+----
+
+== Types
+
+[cols=1]
+|===
+| Name
+| xref:agh/Edge/NodeIter.adoc[`NodeIter`] 
+|===
+
+== Member Functions
+
+[cols=2]
+|===
+| Name
+| Description
+| xref:agh/Edge/2constructor-01c.adoc[`Edge`]         [.small]#[constructor]#
+| 
+| xref:agh/Edge/operator_eq.adoc[`operator&equals;&equals;`] 
+| 
+|===
+
+== Data Members
+
+[cols=1]
+|===
+| Name
+| xref:agh/Edge/from.adoc[`from`] 
+| xref:agh/Edge/label.adoc[`label`] 
+| xref:agh/Edge/to.adoc[`to`] 
+| xref:agh/Edge/weight.adoc[`weight`] 
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

@@ -1,0 +1,23 @@
+[#agh-Network-getNodes-02]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::getNodes
+:relfileprefix: ../../
+:mrdocs:
+
+Returns reference to the std&colon;&colon;list containing all the network nodes&period; Real nodes, not pointer to them, or something like that&period; However, user should not modify contents of this list&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+std::list&lt;N&gt;&
+getNodes();
+----
+
+== Return Value
+
+Reference to the list with all nodes&period;
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

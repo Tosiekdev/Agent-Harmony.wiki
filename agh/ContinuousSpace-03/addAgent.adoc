@@ -1,0 +1,45 @@
+[#agh-ContinuousSpace-03-addAgent]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::addAgent
+:relfileprefix: ../../
+:mrdocs:
+
+Adds agent on the field at specified position&period; It sets pos attribute of the added agent to the specified position&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;RealPositionable Agent&gt;
+requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; &period;&period;&period;)
+void
+addAgent(
+    Agent& agent,
+    RealPoint pos);
+----
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *Agent*
+| Type of the agent we want to add&period;
+|===
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *agent*
+| Agent to be added to the field&period;
+| *pos*
+| Position at which we want to place an agent&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

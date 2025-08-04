@@ -1,0 +1,17 @@
+[#agh-Edge-operator_eq]
+= xref:agh.adoc[agh]::xref:agh/Edge.adoc[Edge]::operator&equals;&equals;
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+bool
+operator&equals;&equals;(xref:agh/Edge.adoc[Edge] const& rhs) const;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

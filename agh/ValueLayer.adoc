@@ -1,0 +1,67 @@
+[#agh-ValueLayer]
+= xref:agh.adoc[agh]::ValueLayer
+:relfileprefix: ../
+:mrdocs:
+
+Represents two&hyphen;dimensional grid for storing space attributes&period; It poses two arrays&colon; one to modify values, and the second one to read them&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;typename T&gt;
+class ValueLayer;
+----
+
+== Member Functions
+
+[cols=2]
+|===
+| Name
+| Description
+| xref:agh/ValueLayer/2constructor.adoc[`ValueLayer`]         [.small]#[constructor]#
+| Constructs ValueLayer with specified value on both layers&period;
+| xref:agh/ValueLayer/apply.adoc[`apply`] 
+| Calls specified function for every attribute value on the write layer&period;
+| xref:agh/ValueLayer/get.adoc[`get`] 
+| Returns value stored at given position on the read layer&period;
+| xref:agh/ValueLayer/getFromWrite.adoc[`getFromWrite`] 
+| Returns val&semi;ue stored at the given position on the write layer&period;
+| xref:agh/ValueLayer/getHeight.adoc[`getHeight`] 
+| Gets height of the grid&period; Equivalent to the maximum y coordinate plus one&period;
+| xref:agh/ValueLayer/getNeighborhood.adoc[`getNeighborhood`] 
+| Returns all points that are neighboring (according to the specified criteria) the chosen central point&period;
+| xref:agh/ValueLayer/getNeighbors.adoc[`getNeighbors`] 
+| Get values from the read layer, neighboring (according to the specified criteria) the chosen central point&period;
+| xref:agh/ValueLayer/getWidth.adoc[`getWidth`] 
+| Gets with of the grid&period; Equivalent to the maximum x coordinate plus one&period;
+| xref:agh/ValueLayer/isToroidal.adoc[`isToroidal`] 
+| Checks if grid is wrapped (top edge is connected with bottom edge, and left edge is connected with right edge)&period;
+| xref:agh/ValueLayer/outOfBounds.adoc[`outOfBounds`] 
+| Checks if given point is beyond the grid&period;
+| xref:agh/ValueLayer/set.adoc[`set`] 
+| Sets specified value at the given position on the write layer&period;
+| xref:agh/ValueLayer/setOnRead.adoc[`setOnRead`] 
+| Sets specified value at the given position on the read layer&period;
+| xref:agh/ValueLayer/swap.adoc[`swap`] 
+| Swaps the write layer with the read layer&period;
+| xref:agh/ValueLayer/toToroidal.adoc[`toToroidal`] 
+| Maps the given point to the coordinates it would have if the grid were toroidal&period;
+| xref:agh/ValueLayer/transform.adoc[`transform`] 
+| Calls specified function for every pair (coordinates, attribute) on the write layer&period;
+|===
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *T*
+| Type of the stored attributes&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

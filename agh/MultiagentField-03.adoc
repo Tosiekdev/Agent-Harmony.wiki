@@ -1,0 +1,30 @@
+[#agh-MultiagentField-03]
+= xref:agh.adoc[agh]::MultiagentField
+:relfileprefix: ../
+:mrdocs:
+
+Representation of two&hyphen;dimensional grid&period; It allows storage of the multiple agents in one cell&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+template&lt;Positionable&period;&period;&period; Agents&gt;
+requires (sizeof&period;&period;&period;(Agents) &gt; 0)
+class MultiagentField;
+----
+
+== Template Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *Agents*
+| Types of the agents to be stored in the struct&period; They must meet Positionable requirements&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

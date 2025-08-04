@@ -1,0 +1,40 @@
+[#agh-Network-getNeighborhood]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::getNeighborhood
+:relfileprefix: ../../
+:mrdocs:
+
+Gets all the nodes which can be found in the distance not greater than specified&period; Optionally it also return the central node&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+std::vector&lt;xref:agh/Network/NodeIter.adoc[NodeIter]&gt;
+getNeighborhood(
+    N const& node,
+    size&lowbar;t radius = 1,
+    bool center = false);
+----
+
+== Return Value
+
+Vector containing pointers to the nodes which are neighbors of the central node&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *node*
+| Node which neighbors we want to obtain&period;
+| *radius*
+| Distance in which we want to search for the neighbors&period;
+| *center*
+| Boolean value indicating if function should also return the central node&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

@@ -1,0 +1,33 @@
+[#agh-Network-removeEdge-0a]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::removeEdge
+:relfileprefix: ../../
+:mrdocs:
+
+Removes unlabeled connection between two nodes&period; If the network is undirected it also removes symmetrical edge from the second node to the first&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+void
+removeEdge(
+    N const& from,
+    N const& to);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *from*
+| Node where the edge starts&period;
+| *to*
+| Node where the edge ends&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

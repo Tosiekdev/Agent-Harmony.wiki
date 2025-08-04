@@ -1,0 +1,16 @@
+[#agh-Edge-NodeIter]
+= xref:agh.adoc[agh]::xref:agh/Edge.adoc[Edge]::NodeIter
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using NodeIter = std::list&lt;N&gt;::iterator;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

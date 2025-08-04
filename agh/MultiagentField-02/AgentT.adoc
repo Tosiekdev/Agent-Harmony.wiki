@@ -1,0 +1,18 @@
+[#agh-MultiagentField-02-AgentT]
+= xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::AgentT
+:relfileprefix: ../../
+:mrdocs:
+
+Type of the stored agent&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using AgentT = std::variant&lt;Agents*&period;&period;&period;&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

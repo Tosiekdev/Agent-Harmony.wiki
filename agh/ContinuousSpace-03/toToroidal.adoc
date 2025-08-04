@@ -1,0 +1,34 @@
+[#agh-ContinuousSpace-03-toToroidal]
+= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::toToroidal
+:relfileprefix: ../../
+:mrdocs:
+
+Maps the given point to the coordinates it would have if the grid were toroidal&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+RealPoint
+toToroidal(RealPoint p) const;
+----
+
+== Return Value
+
+Point mapped to the proper coordinates&period;
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *p*
+| Point to be converted&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

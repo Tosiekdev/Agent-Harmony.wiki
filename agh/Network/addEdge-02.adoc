@@ -1,0 +1,36 @@
+[#agh-Network-addEdge-02]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::addEdge
+:relfileprefix: ../../
+:mrdocs:
+
+Adds connection between two nodes&period; Added node will have attributes specified in sent EdgeOption object&period; If the network is undirected, edge from the second node to first, with specified attributes, will also be added&period; If any of the given nodes does not exist in the network, it will be added&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+void
+addEdge(
+    N const& from,
+    N const& to,
+    xref:agh/EdgeOptions.adoc[EdgeOptions]&lt;L&gt; options);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *from*
+| Node where edge starts&period;
+| *to*
+| Node where edge ends&period;
+| *options*
+| Properties of the edge&colon; weight or label&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

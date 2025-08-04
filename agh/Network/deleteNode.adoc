@@ -1,0 +1,29 @@
+[#agh-Network-deleteNode]
+= xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::deleteNode
+:relfileprefix: ../../
+:mrdocs:
+
+Removes given node from the network&period; Added node won&apos;t have any attributes&period;
+
+== Synopsis
+
+Declared in `&lt;space&sol;Network&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+void
+deleteNode(N const& node);
+----
+
+== Parameters
+
+[cols=2]
+|===
+| Name
+| Description
+| *node*
+| Node to remove&period;
+|===
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

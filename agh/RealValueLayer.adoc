@@ -1,0 +1,16 @@
+[#agh-RealValueLayer]
+= xref:agh.adoc[agh]::RealValueLayer
+:relfileprefix: ../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using RealValueLayer = xref:agh/ValueLayer.adoc[ValueLayer]&lt;double&gt;;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

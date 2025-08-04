@@ -1,0 +1,21 @@
+[#agh-Edge-2constructor-019]
+= xref:agh.adoc[agh]::xref:agh/Edge.adoc[Edge]::Edge
+:relfileprefix: ../../
+:mrdocs:
+
+== Synopsis
+
+Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+explicit
+Edge(
+    xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
+    xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
+    L const& l,
+    double const w);
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#
