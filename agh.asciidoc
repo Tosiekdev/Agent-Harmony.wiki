@@ -4,7 +4,7 @@
 |===
 | Name
 | Description
-| xref:agh/ContinuousSpace-03.adoc[`ContinuousSpace`] 
+| xref:agh/ContinuousSpace-03.asciidoc[`ContinuousSpace`] 
 | Representation of two&hyphen;dimensional continuous field&period;
 | xref:agh/ContinuousSpace-04.adoc[`ContinuousSpace`] 
 | Representation of two&hyphen;dimensional continuous field&period;
