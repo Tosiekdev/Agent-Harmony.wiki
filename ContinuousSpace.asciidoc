@@ -1,7 +1,4 @@
-[#agh-ContinuousSpace-03]
-= xref:agh.adoc[agh]::ContinuousSpace
-:relfileprefix: ../
-:mrdocs:
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[agh]::ContinuousSpace
 
 Representation of two-dimensional continuous field.
 
@@ -30,7 +27,7 @@ class ContinuousSpace;
 |===
 | Name
 | Description
-| xref:agh/ContinuousSpace-03/2constructor.adoc[`ContinuousSpace`]         [.small]#[constructor]#
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-constructor[`ContinuousSpace`]         [.small]#[constructor]#
 | Creates empty space that has specified attributes.
 | xref:agh/ContinuousSpace-03/addAgent.adoc[`addAgent`] 
 | Adds agent on the field at specified position. It sets pos attribute of the added agent to the specified position.
