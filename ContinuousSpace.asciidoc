@@ -1,7 +1,4 @@
-[#agh-ContinuousSpace-03]
-= xref:agh.adoc[agh]::ContinuousSpace
-:relfileprefix: ../
-:mrdocs:
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[agh]::ContinuousSpace
 
 Representation of two-dimensional continuous field.
 
