@@ -7,9 +7,9 @@
 
 == Synopses
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
-Adds connection between two nodes&period; Added node won&apos;t have any additional attributes&period; If the network is undirected, edge from the second node to the first will also be added&period; If any of the given nodes does not exist in the network, it will be added&period;
+Adds connection between two nodes. Added node won&apos;t have any additional attributes. If the network is undirected, edge from the second node to the first will also be added. If any of the given nodes does not exist in the network, it will be added.
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -20,9 +20,9 @@ xref:agh/Network/addEdge-04.adoc[addEdge](
     N const& to);
 ----
 
-[.small]#xref:agh/Network/addEdge-04.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/Network/addEdge-04.adoc[_» more..._]#
 
-Adds connection between two nodes&period; Added node will have attributes specified in sent EdgeOption object&period; If the network is undirected, edge from the second node to first, with specified attributes, will also be added&period; If any of the given nodes does not exist in the network, it will be added&period;
+Adds connection between two nodes. Added node will have attributes specified in sent EdgeOption object. If the network is undirected, edge from the second node to first, with specified attributes, will also be added. If any of the given nodes does not exist in the network, it will be added.
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -34,7 +34,7 @@ xref:agh/Network/addEdge-02.adoc[addEdge](
     xref:agh/EdgeOptions.adoc[EdgeOptions]&lt;L&gt; options);
 ----
 
-[.small]#xref:agh/Network/addEdge-02.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/Network/addEdge-02.adoc[_» more..._]#
 
 == Parameters
 
@@ -43,11 +43,11 @@ xref:agh/Network/addEdge-02.adoc[addEdge](
 | Name
 | Description
 | *from*
-| Node where edge starts&period;
+| Node where edge starts.
 | *to*
-| Node where edge ends&period;
+| Node where edge ends.
 | *options*
-| Properties of the edge&colon; weight or label&period;
+| Properties of the edge&colon; weight or label.
 |===
 
 

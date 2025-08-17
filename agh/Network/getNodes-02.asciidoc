@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Returns reference to the std&colon;&colon;list containing all the network nodes&period; Real nodes, not pointer to them, or something like that&period; However, user should not modify contents of this list&period;
+Returns reference to the std&colon;&colon;list containing all the network nodes. Real nodes, not pointer to them, or something like that. However, user should not modify contents of this list.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -17,7 +17,7 @@ getNodes();
 
 == Return Value
 
-Reference to the list with all nodes&period;
+Reference to the list with all nodes.
 
 
 [.small]#Created with https://www.mrdocs.com[MrDocs]#

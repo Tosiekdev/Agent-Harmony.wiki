@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Gets height of the grid&period; Equivalent to the maximum y coordinate plus one&period;
+Gets height of the grid. Equivalent to the maximum y coordinate plus one.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ getHeight() const;
 
 == Return Value
 
-Height of the grid&period;
+Height of the grid.
 
 
 [.small]#Created with https://www.mrdocs.com[MrDocs]#

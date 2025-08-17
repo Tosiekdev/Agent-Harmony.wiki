@@ -3,16 +3,16 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Removes specified agent from the field&period; This modifies the value of the pos attribute of the agent&period;
+Removes specified agent from the field. This modifies the value of the pos attribute of the agent.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 template&lt;RealPositionable Agent&gt;
-requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; &period;&period;&period;) &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;Agent&gt;
+requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; ...) &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;Agent&gt;
 void
 removeAgent(Agent& agent);
 ----
@@ -24,7 +24,7 @@ removeAgent(Agent& agent);
 | Name
 | Description
 | *Agent*
-| Type of the agent we want to remove&period;
+| Type of the agent we want to remove.
 |===
 
 == Parameters
@@ -34,7 +34,7 @@ removeAgent(Agent& agent);
 | Name
 | Description
 | *agent*
-| Agent to be removed&period;
+| Agent to be removed.
 |===
 
 

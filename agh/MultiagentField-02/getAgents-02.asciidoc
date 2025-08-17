@@ -3,13 +3,13 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Gets all agents present at the given position&period; Returns empty vector if there is no agent at given position&period;
+Gets all agents present at the given position. Returns empty vector if there is no agent at given position.
 
 == Synopses
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
-Gets all agents present at the given position&period; Returns empty vector if there is no agent at given position&period;
+Gets all agents present at the given position. Returns empty vector if there is no agent at given position.
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -18,9 +18,9 @@ xref:agh/MultiagentField-02/SquareT.adoc[SquareT]&
 xref:agh/MultiagentField-02/getAgents-04.adoc[getAgents](Point pos);
 ----
 
-[.small]#xref:agh/MultiagentField-02/getAgents-04.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/MultiagentField-02/getAgents-04.adoc[_» more..._]#
 
-Gets all agents present at the given position&period; Returns empty vector if there is no agent at given position&period;
+Gets all agents present at the given position. Returns empty vector if there is no agent at given position.
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -29,12 +29,12 @@ xref:agh/MultiagentField-02/SquareT.adoc[SquareT] const&
 xref:agh/MultiagentField-02/getAgents-05.adoc[getAgents](Point pos) const;
 ----
 
-[.small]#xref:agh/MultiagentField-02/getAgents-05.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/MultiagentField-02/getAgents-05.adoc[_» more..._]#
 
 == Return Value
 
-* Reference to the specified cell&period;
-* Reference to the specified constant cell&period;
+* Reference to the specified cell.
+* Reference to the specified constant cell.
 
 == Parameters
 
@@ -43,7 +43,7 @@ xref:agh/MultiagentField-02/getAgents-05.adoc[getAgents](Point pos) const;
 | Name
 | Description
 | *pos*
-| Position to get agents from&period;
+| Position to get agents from.
 |===
 
 

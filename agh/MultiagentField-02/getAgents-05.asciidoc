@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Gets all agents present at the given position&period; Returns empty vector if there is no agent at given position&period;
+Gets all agents present at the given position. Returns empty vector if there is no agent at given position.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -17,7 +17,7 @@ getAgents(Point pos) const;
 
 == Return Value
 
-Reference to the specified constant cell&period;
+Reference to the specified constant cell.
 
 == Parameters
 
@@ -26,7 +26,7 @@ Reference to the specified constant cell&period;
 | Name
 | Description
 | *pos*
-| Position to get agents from&period;
+| Position to get agents from.
 |===
 
 

@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Returns value stored at given position on the read layer&period;
+Returns value stored at given position on the read layer.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -17,7 +17,7 @@ get(Point pos) const;
 
 == Return Value
 
-Value stored at given position&period;
+Value stored at given position.
 
 == Parameters
 
@@ -26,7 +26,7 @@ Value stored at given position&period;
 | Name
 | Description
 | *pos*
-| Position to get value from&period;
+| Position to get value from.
 |===
 
 

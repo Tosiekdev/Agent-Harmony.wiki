@@ -5,7 +5,7 @@
 
 == Synopses
 
-Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+Declared in `&lt;space&sol;Edge.hpp&gt;`
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -16,7 +16,7 @@ xref:agh/Edge/2constructor-0a.adoc[Edge](
     xref:agh/Edge/NodeIter.adoc[NodeIter] toNode);
 ----
 
-[.small]#xref:agh/Edge/2constructor-0a.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/Edge/2constructor-0a.adoc[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -28,7 +28,7 @@ xref:agh/Edge/2constructor-064.adoc[Edge](
     xref:agh/EdgeOptions.adoc[EdgeOptions]&lt;L&gt; options);
 ----
 
-[.small]#xref:agh/Edge/2constructor-064.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/Edge/2constructor-064.adoc[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -40,7 +40,7 @@ xref:agh/Edge/2constructor-06c.adoc[Edge](
     double const w);
 ----
 
-[.small]#xref:agh/Edge/2constructor-06c.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/Edge/2constructor-06c.adoc[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -52,7 +52,7 @@ xref:agh/Edge/2constructor-0b.adoc[Edge](
     L const& l);
 ----
 
-[.small]#xref:agh/Edge/2constructor-0b.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/Edge/2constructor-0b.adoc[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
@@ -65,7 +65,7 @@ xref:agh/Edge/2constructor-019.adoc[Edge](
     double const w);
 ----
 
-[.small]#xref:agh/Edge/2constructor-019.adoc[_» more&period;&period;&period;_]#
+[.small]#xref:agh/Edge/2constructor-019.adoc[_» more..._]#
 
 
 [.small]#Created with https://www.mrdocs.com[MrDocs]#

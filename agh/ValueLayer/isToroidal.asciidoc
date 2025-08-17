@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Checks if grid is wrapped (top edge is connected with bottom edge, and left edge is connected with right edge)&period;
+Checks if grid is wrapped (top edge is connected with bottom edge, and left edge is connected with right edge).
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ isToroidal() const;
 
 == Return Value
 
-True if grid is representing wrapped space, false otherwise&period;
+True if grid is representing wrapped space, false otherwise.
 
 
 [.small]#Created with https://www.mrdocs.com[MrDocs]#

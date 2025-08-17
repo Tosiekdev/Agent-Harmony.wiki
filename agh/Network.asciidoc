@@ -3,11 +3,11 @@
 :relfileprefix: ../
 :mrdocs:
 
-Class template which aims to represent graphs&period; Both directed and undirected&period; It imposes only small requirements for the type of nodes and type of edges&apos; labels&period; If there is more than one connection between two nodes, then they have to have different label&period;
+Class template which aims to represent graphs. Both directed and undirected. It imposes only small requirements for the type of nodes and type of edges&apos; labels. If there is more than one connection between two nodes, then they have to have different label.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -24,13 +24,13 @@ class Network;
 | Name
 | Description
 | xref:agh/Network/CEdgePtr.adoc[`CEdgePtr`] 
-| Pointer type to a constant edge&period;
+| Pointer type to a constant edge.
 | xref:agh/Network/EdgeSet.adoc[`EdgeSet`] 
-| Type of the set of edges&period;
+| Type of the set of edges.
 | xref:agh/Network/EdgeT.adoc[`EdgeT`] 
-| Type of the edge&period;
+| Type of the edge.
 | xref:agh/Network/NodeIter.adoc[`NodeIter`] 
-| Type of the node iterator&period;
+| Type of the node iterator.
 |===
 
 == Member Functions
@@ -40,29 +40,29 @@ class Network;
 | Name
 | Description
 | xref:agh/Network/2constructor.adoc[`Network`]         [.small]#[constructor]#
-| Creates new empty network&period;
+| Creates new empty network.
 | xref:agh/Network/addEdge-08.adoc[`addEdge`] 
 | `addEdge` overloads
 | xref:agh/Network/addNode.adoc[`addNode`] 
-| Adds given node to the network, without connecting it to any other node&period; If node is already present in the network, reference to the existing object will be returned&period;
+| Adds given node to the network, without connecting it to any other node. If node is already present in the network, reference to the existing object will be returned.
 | xref:agh/Network/deleteNode.adoc[`deleteNode`] 
-| Removes given node from the network&period; Added node won&apos;t have any attributes&period;
+| Removes given node from the network. Added node won&apos;t have any attributes.
 | xref:agh/Network/getEdge.adoc[`getEdge`] 
 | 
 | xref:agh/Network/getEdges.adoc[`getEdges`] 
-| Returns all the edges that have a source in the given node&period; For undirected networks it means that all the edges connected to that node are returned&period;
+| Returns all the edges that have a source in the given node. For undirected networks it means that all the edges connected to that node are returned.
 | xref:agh/Network/getNeighborhood.adoc[`getNeighborhood`] 
-| Gets all the nodes which can be found in the distance not greater than specified&period; Optionally it also return the central node&period;
+| Gets all the nodes which can be found in the distance not greater than specified. Optionally it also return the central node.
 | xref:agh/Network/getNodes-0e.adoc[`getNodes`] 
 | `getNodes` overloads
 | xref:agh/Network/hasNode.adoc[`hasNode`] 
-| Checks if given node is present in the network&period;
+| Checks if given node is present in the network.
 | xref:agh/Network/removeEdge-05.adoc[`removeEdge`] 
 | `removeEdge` overloads
 | xref:agh/Network/removeEdges.adoc[`removeEdges`] 
-| Removes all edges starting at the given node&period; If the network is undirected it also removes edges ending in that node&period;
+| Removes all edges starting at the given node. If the network is undirected it also removes edges ending in that node.
 | xref:agh/Network/updateNode.adoc[`updateNode`] 
-| Finds node equivalent to passed in the network and updates it value accordingly&period; This function makes sense only if not all attributes of the two nodes must be equal to consider those nodes equivalent&period;
+| Finds node equivalent to passed in the network and updates it value accordingly. This function makes sense only if not all attributes of the two nodes must be equal to consider those nodes equivalent.
 |===
 
 == Template Parameters
@@ -72,9 +72,9 @@ class Network;
 | Name
 | Description
 | *N*
-| Type of the nodes of the graph&period; It should meet Node requirements&period;
+| Type of the nodes of the graph. It should meet Node requirements.
 | *L*
-| Type of the labels of graph&apos;s edges&period; It should meet Label requirements&period;
+| Type of the labels of graph&apos;s edges. It should meet Label requirements.
 |===
 
 

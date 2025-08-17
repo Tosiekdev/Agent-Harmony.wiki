@@ -5,7 +5,7 @@
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ getEdge(
 
 == Return Value
 
-Optional pointer to the const found edge&period;
+Optional pointer to the const found edge.
 
 == Parameters
 
@@ -27,11 +27,11 @@ Optional pointer to the const found edge&period;
 | Name
 | Description
 | *from*
-| Source node of the edge&period;
+| Source node of the edge.
 | *to*
-| End node of the edge&period;
+| End node of the edge.
 | *label*
-| Label of the edge&period;
+| Label of the edge.
 |===
 
 

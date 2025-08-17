@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Get agent count at the given position&period;
+Get agent count at the given position.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ agentCount(RealPoint p) const;
 
 == Return Value
 
-Number of agent at the specified cell&period;
+Number of agent at the specified cell.
 
 == Parameters
 
@@ -27,7 +27,7 @@ Number of agent at the specified cell&period;
 | Name
 | Description
 | *p*
-| Point at which we want to count agents&period;
+| Point at which we want to count agents.
 |===
 
 

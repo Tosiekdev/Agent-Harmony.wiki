@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Gets with of the grid&period; Equivalent to the maximum x coordinate plus one&period;
+Gets with of the grid. Equivalent to the maximum x coordinate plus one.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ getWidth() const;
 
 == Return Value
 
-Width of the grid&period;
+Width of the grid.
 
 
 [.small]#Created with https://www.mrdocs.com[MrDocs]#

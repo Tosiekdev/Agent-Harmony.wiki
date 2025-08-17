@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Gets all empty cells of the grid&period;
+Gets all empty cells of the grid.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ getEmpty() const;
 
 == Return Value
 
-Vector containing the coordinates of grids without an agent&period;
+Vector containing the coordinates of grids without an agent.
 
 
 [.small]#Created with https://www.mrdocs.com[MrDocs]#

@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Maps the given point to the coordinates it would have if the grid were toroidal&period;
+Maps the given point to the coordinates it would have if the grid were toroidal.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ toToroidal(Point p) const;
 
 == Return Value
 
-Point mapped to the proper coordinates&period;
+Point mapped to the proper coordinates.
 
 == Parameters
 
@@ -27,7 +27,7 @@ Point mapped to the proper coordinates&period;
 | Name
 | Description
 | *p*
-| Point to be converted&period;
+| Point to be converted.
 |===
 
 

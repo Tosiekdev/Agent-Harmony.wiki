@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Constructs ValueLayer with specified value on both layers&period;
+Constructs ValueLayer with specified value on both layers.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -26,13 +26,13 @@ ValueLayer(
 | Name
 | Description
 | *pWidth*
-| Width of the layer&period;
+| Width of the layer.
 | *pHeight*
-| Height of the layer&period;
+| Height of the layer.
 | *torus*
-| Should layer wrap&period;
+| Should layer wrap.
 | *initValue*
-| Initial value of the read and write layers&period;
+| Initial value of the read and write layers.
 |===
 
 

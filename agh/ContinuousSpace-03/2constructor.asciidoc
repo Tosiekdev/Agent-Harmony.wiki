@@ -3,7 +3,7 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Creates empty space that has specified attributes&period;
+Creates empty space that has specified attributes.
 
 == Synopsis
 
@@ -26,13 +26,13 @@ ContinuousSpace(
 | Name
 | Description
 | *pWidth*
-| Width of the space&period;
+| Width of the space.
 | *pHeight*
-| Height of the space&period;
+| Height of the space.
 | *dx*
-| Discretization of the space&period;
+| Discretization of the space.
 | *torus*
-| Should space wrap&period;
+| Should space wrap.
 |===
 
 

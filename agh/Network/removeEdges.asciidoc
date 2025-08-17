@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Removes all edges starting at the given node&period; If the network is undirected it also removes edges ending in that node&period;
+Removes all edges starting at the given node. If the network is undirected it also removes edges ending in that node.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -22,7 +22,7 @@ removeEdges(N const& node);
 | Name
 | Description
 | *node*
-| Source edge of the edges to remove&period;
+| Source edge of the edges to remove.
 |===
 
 

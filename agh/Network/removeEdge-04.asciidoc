@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Removes specified edge from the network&period; If the network is undirected it also removes symmetrical edge from the second node to the first&period;
+Removes specified edge from the network. If the network is undirected it also removes symmetrical edge from the second node to the first.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -22,7 +22,7 @@ removeEdge(xref:agh/Network/EdgeT.adoc[EdgeT] const& edge);
 | Name
 | Description
 | *edge*
-| Edge to remove&period;
+| Edge to remove.
 |===
 
 

@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Type of the cell&period;
+Type of the cell.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

@@ -3,16 +3,16 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Get agents neighboring (according to the specified criteria) the chosen central point&period;
+Get agents neighboring (according to the specified criteria) the chosen central point.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 &lsqb;&lsqb;nodiscard&rsqb;&rsqb;
-std::vector&lt;xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]&lt;Agents&period;&period;&period;&gt;::xref:agh/ContinuousSpace-03/AgentT.adoc[AgentT]&gt;
+std::vector&lt;xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]&lt;Agents...&gt;::xref:agh/ContinuousSpace-03/AgentT.adoc[AgentT]&gt;
 getNeighbors(
     RealPoint pos,
     float r,
@@ -22,7 +22,7 @@ getNeighbors(
 
 == Return Value
 
-Vector of pointers to agents neighbouring with the specified grid cell&period;
+Vector of pointers to agents neighbouring with the specified grid cell.
 
 == Parameters
 
@@ -31,13 +31,13 @@ Vector of pointers to agents neighbouring with the specified grid cell&period;
 | Name
 | Description
 | *pos*
-| Point which neighbors we want to get&period;
+| Point which neighbors we want to get.
 | *r*
-| Radius of the neighborhood we want to get&period;
+| Radius of the neighborhood we want to get.
 | *euclidean*
-| Flag indicating if we calculate distance using Euclidean distance or Chebyshev distance&period;
+| Flag indicating if we calculate distance using Euclidean distance or Chebyshev distance.
 | *center*
-| If set to true, also the central point will be returned&period;
+| If set to true, also the central point will be returned.
 |===
 
 

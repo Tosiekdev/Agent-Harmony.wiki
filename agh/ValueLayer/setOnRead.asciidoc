@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Sets specified value at the given position on the read layer&period;
+Sets specified value at the given position on the read layer.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -24,9 +24,9 @@ setOnRead(
 | Name
 | Description
 | *pos*
-| Position to set value at&period;
+| Position to set value at.
 | *value*
-| Value to set&period;
+| Value to set.
 |===
 
 

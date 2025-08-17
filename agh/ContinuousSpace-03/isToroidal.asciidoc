@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Checks if grid is wrapped (top edge is connected with bottom edge, and left edge is connected with right edge)&period;
+Checks if grid is wrapped (top edge is connected with bottom edge, and left edge is connected with right edge).
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

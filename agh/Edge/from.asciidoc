@@ -5,7 +5,7 @@
 
 == Synopsis
 
-Declared in `&lt;space&sol;Edge&period;hpp&gt;`
+Declared in `&lt;space&sol;Edge.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

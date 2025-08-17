@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Type of the node iterator&period;
+Type of the node iterator.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

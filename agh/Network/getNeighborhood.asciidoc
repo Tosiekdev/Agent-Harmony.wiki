@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Gets all the nodes which can be found in the distance not greater than specified&period; Optionally it also return the central node&period;
+Gets all the nodes which can be found in the distance not greater than specified. Optionally it also return the central node.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -20,7 +20,7 @@ getNeighborhood(
 
 == Return Value
 
-Vector containing pointers to the nodes which are neighbors of the central node&period;
+Vector containing pointers to the nodes which are neighbors of the central node.
 
 == Parameters
 
@@ -29,11 +29,11 @@ Vector containing pointers to the nodes which are neighbors of the central node&
 | Name
 | Description
 | *node*
-| Node which neighbors we want to obtain&period;
+| Node which neighbors we want to obtain.
 | *radius*
-| Distance in which we want to search for the neighbors&period;
+| Distance in which we want to search for the neighbors.
 | *center*
-| Boolean value indicating if function should also return the central node&period;
+| Boolean value indicating if function should also return the central node.
 |===
 
 

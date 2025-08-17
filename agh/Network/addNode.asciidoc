@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Adds given node to the network, without connecting it to any other node&period; If node is already present in the network, reference to the existing object will be returned&period;
+Adds given node to the network, without connecting it to any other node. If node is already present in the network, reference to the existing object will be returned.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -17,7 +17,7 @@ addNode(N const& node);
 
 == Return Value
 
-Reference to the added node&period;
+Reference to the added node.
 
 == Parameters
 
@@ -26,7 +26,7 @@ Reference to the added node&period;
 | Name
 | Description
 | *node*
-| Node to add&period;
+| Node to add.
 |===
 
 

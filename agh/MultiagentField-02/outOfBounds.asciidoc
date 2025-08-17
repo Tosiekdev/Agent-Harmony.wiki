@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Checks if given point is beyond the grid&period;
+Checks if given point is beyond the grid.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -18,7 +18,7 @@ outOfBounds(Point p) const;
 
 == Return Value
 
-Boolean value indicating if given point is out of the bounds of the grid&period;
+Boolean value indicating if given point is out of the bounds of the grid.
 
 == Parameters
 
@@ -27,7 +27,7 @@ Boolean value indicating if given point is out of the bounds of the grid&period;
 | Name
 | Description
 | *p*
-| Point to be checked&period;
+| Point to be checked.
 |===
 
 

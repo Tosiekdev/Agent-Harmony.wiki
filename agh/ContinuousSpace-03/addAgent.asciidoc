@@ -3,16 +3,16 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Adds agent on the field at specified position&period; It sets pos attribute of the added agent to the specified position&period;
+Adds agent on the field at specified position. It sets pos attribute of the added agent to the specified position.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 template&lt;RealPositionable Agent&gt;
-requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; &period;&period;&period;)
+requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; ...)
 void
 addAgent(
     Agent& agent,
@@ -26,7 +26,7 @@ addAgent(
 | Name
 | Description
 | *Agent*
-| Type of the agent we want to add&period;
+| Type of the agent we want to add.
 |===
 
 == Parameters
@@ -36,9 +36,9 @@ addAgent(
 | Name
 | Description
 | *agent*
-| Agent to be added to the field&period;
+| Agent to be added to the field.
 | *pos*
-| Position at which we want to place an agent&period;
+| Position at which we want to place an agent.
 |===
 
 

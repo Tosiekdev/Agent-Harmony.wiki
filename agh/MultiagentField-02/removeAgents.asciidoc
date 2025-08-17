@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Removes all agents at specified grid cell&period; This modifies the value of the pos attribute of deleted agents&period;
+Removes all agents at specified grid cell. This modifies the value of the pos attribute of deleted agents.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -22,7 +22,7 @@ removeAgents(Point pos);
 | Name
 | Description
 | *pos*
-| Position at which we want to remove agents&period;
+| Position at which we want to remove agents.
 |===
 
 

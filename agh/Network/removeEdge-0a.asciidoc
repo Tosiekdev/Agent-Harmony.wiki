@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Removes unlabeled connection between two nodes&period; If the network is undirected it also removes symmetrical edge from the second node to the first&period;
+Removes unlabeled connection between two nodes. If the network is undirected it also removes symmetrical edge from the second node to the first.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -24,9 +24,9 @@ removeEdge(
 | Name
 | Description
 | *from*
-| Node where the edge starts&period;
+| Node where the edge starts.
 | *to*
-| Node where the edge ends&period;
+| Node where the edge ends.
 |===
 
 

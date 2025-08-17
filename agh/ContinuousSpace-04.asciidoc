@@ -3,16 +3,16 @@
 :relfileprefix: ../
 :mrdocs:
 
-Representation of two&hyphen;dimensional continuous field&period;
+Representation of two&hyphen;dimensional continuous field.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-template&lt;RealPositionable&period;&period;&period; Agents&gt;
-requires (sizeof&period;&period;&period;(Agents) &gt; 0)
+template&lt;RealPositionable... Agents&gt;
+requires (sizeof...(Agents) &gt; 0)
 class ContinuousSpace;
 ----
 
@@ -23,7 +23,7 @@ class ContinuousSpace;
 | Name
 | Description
 | *Agents*
-| Types of the agents to be stored in the struct&period; They must meet RealPositionable requirements&period;
+| Types of the agents to be stored in the struct. They must meet RealPositionable requirements.
 |===
 
 

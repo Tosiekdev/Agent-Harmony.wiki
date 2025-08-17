@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Swaps the write layer with the read layer&period;
+Swaps the write layer with the read layer.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer&period;hpp&gt;`
+Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

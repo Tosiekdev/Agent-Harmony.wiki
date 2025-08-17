@@ -5,7 +5,7 @@
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -20,7 +20,7 @@ getNeighborhood(
 
 == Return Value
 
-Vector of points neighbouring the specified one&period;
+Vector of points neighbouring the specified one.
 
 == Parameters
 
@@ -29,13 +29,13 @@ Vector of points neighbouring the specified one&period;
 | Name
 | Description
 | *pos*
-| Point which neighborhood we want to get&period;
+| Point which neighborhood we want to get.
 | *r*
-| Radius of the neighborhood&period;
+| Radius of the neighborhood.
 | *moore*
-| Flag indicating if we want a Moore (true), or von Neumann (false) neighborhood&period;
+| Flag indicating if we want a Moore (true), or von Neumann (false) neighborhood.
 | *center*
-| If set to true, also the central point will be returned&period;
+| If set to true, also the central point will be returned.
 |===
 
 

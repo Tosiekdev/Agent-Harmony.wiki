@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Creates new empty network&period;
+Creates new empty network.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -22,7 +22,7 @@ Network(bool const isDirected = false);
 | Name
 | Description
 | *isDirected*
-| Is represented graph directed&period;
+| Is represented graph directed.
 |===
 
 

@@ -5,11 +5,11 @@
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-using AgentT = std::variant&lt;Agents*&period;&period;&period;&gt;;
+using AgentT = std::variant&lt;Agents*...&gt;;
 ----
 
 

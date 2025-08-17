@@ -3,11 +3,11 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Checks if given node is present in the network&period;
+Checks if given node is present in the network.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network&period;hpp&gt;`
+Declared in `&lt;space&sol;Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
@@ -17,7 +17,7 @@ hasNode(N const& node);
 
 == Return Value
 
-True if node equivalent to passed is present in the network, false otherwise&period;
+True if node equivalent to passed is present in the network, false otherwise.
 
 == Parameters
 
@@ -26,7 +26,7 @@ True if node equivalent to passed is present in the network, false otherwise&per
 | Name
 | Description
 | *node*
-| Node to check if is in the network&period;
+| Node to check if is in the network.
 |===
 
 

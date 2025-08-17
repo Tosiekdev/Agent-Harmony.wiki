@@ -3,16 +3,16 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Moves agent to the specified location&period; If agent wasn&apos;t present on the field it is added&period; It modifies value of the pos attribute of the agent&period;
+Moves agent to the specified location. If agent wasn&apos;t present on the field it is added. It modifies value of the pos attribute of the agent.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace&period;hpp&gt;`
+Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 template&lt;RealPositionable Agent&gt;
-requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; &period;&period;&period;) &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;Agent&gt;
+requires (std&colon;&colon;is&lowbar;same&lowbar;v&lt;Agent, Agents&gt; &verbar;&verbar; ...) &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;Agent&gt;
 void
 moveAgent(
     Agent& agent,
@@ -26,7 +26,7 @@ moveAgent(
 | Name
 | Description
 | *Agent*
-| Type of the agent we want to move&period;
+| Type of the agent we want to move.
 |===
 
 == Parameters
@@ -36,9 +36,9 @@ moveAgent(
 | Name
 | Description
 | *agent*
-| Agent to be moved&period;
+| Agent to be moved.
 | *pos*
-| Position we want to move agent to&period;
+| Position we want to move agent to.
 |===
 
 

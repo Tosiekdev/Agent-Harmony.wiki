@@ -3,15 +3,15 @@
 :relfileprefix: ../../
 :mrdocs:
 
-Type of the stored agent&period;
+Type of the stored agent.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField&period;hpp&gt;`
+Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-using AgentT = std::variant&lt;Agents*&period;&period;&period;&gt;;
+using AgentT = std::variant&lt;Agents*...&gt;;
 ----
 
 
