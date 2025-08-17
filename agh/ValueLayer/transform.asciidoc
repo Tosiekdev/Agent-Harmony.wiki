@@ -7,7 +7,7 @@ Calls specified function for every pair (coordinates, attribute) on the write la
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
+Declared in `&lt;space/ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

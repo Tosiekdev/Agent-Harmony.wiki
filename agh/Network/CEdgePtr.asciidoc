@@ -7,7 +7,7 @@ Pointer type to a constant edge.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network.hpp&gt;`
+Declared in `&lt;space/Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

@@ -7,7 +7,7 @@ Gets height of the grid. Equivalent to the first y coordinate which is out of bo
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
+Declared in `&lt;space/ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

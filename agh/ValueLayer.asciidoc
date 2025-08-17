@@ -7,7 +7,7 @@ Represents two&hyphen;dimensional grid for storing space attributes. It poses tw
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
+Declared in `&lt;space/ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

@@ -7,7 +7,7 @@ Gets with of the grid. Equivalent to the first x coordinate which is out of boun
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
+Declared in `&lt;space/ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

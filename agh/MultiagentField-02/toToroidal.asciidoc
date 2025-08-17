@@ -7,7 +7,7 @@ Maps the given point to the coordinates it would have if the grid were toroidal.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
+Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

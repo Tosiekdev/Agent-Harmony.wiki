@@ -7,7 +7,7 @@ Get agent count at the given position.
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
+Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

@@ -7,7 +7,7 @@ Finds node equivalent to passed in the network and updates it value accordingly.
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network.hpp&gt;`
+Declared in `&lt;space/Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

@@ -7,7 +7,7 @@ Get agents neighboring (according to the specified criteria) the chosen central 
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
+Declared in `&lt;space/ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

@@ -7,7 +7,7 @@
 
 == Synopses
 
-Declared in `&lt;space&sol;Network.hpp&gt;`
+Declared in `&lt;space/Network.hpp&gt;`
 
 Returns reference to the std&colon;&colon;list containing all the network nodes. Real nodes, not pointer to them, or something like that. However, user should not modify contents of this list.
 

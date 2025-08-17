@@ -7,7 +7,7 @@ Removes specified agent from the grid. This modifies the value of the pos attrib
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
+Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

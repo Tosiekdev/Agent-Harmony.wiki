@@ -7,7 +7,7 @@ Adds agent on the field at specified position. It sets pos attribute of the adde
 
 == Synopsis
 
-Declared in `&lt;space&sol;ContinuousSpace.hpp&gt;`
+Declared in `&lt;space/ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

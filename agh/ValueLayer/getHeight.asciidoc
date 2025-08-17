@@ -7,7 +7,7 @@ Gets height of the grid. Equivalent to the maximum y coordinate plus one.
 
 == Synopsis
 
-Declared in `&lt;space&sol;ValueLayer.hpp&gt;`
+Declared in `&lt;space/ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

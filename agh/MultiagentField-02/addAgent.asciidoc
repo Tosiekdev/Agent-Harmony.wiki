@@ -7,7 +7,7 @@ Adds agent on the field at specified position.It sets pos attribute of the added
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
+Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

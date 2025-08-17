@@ -7,7 +7,7 @@ Class template which aims to represent graphs. Both directed and undirected. It 
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network.hpp&gt;`
+Declared in `&lt;space/Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

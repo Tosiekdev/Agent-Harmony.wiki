@@ -7,7 +7,7 @@ Checks if grid is wrapped (top edge is connected with bottom edge, and left edge
 
 == Synopsis
 
-Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
+Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----

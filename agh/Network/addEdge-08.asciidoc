@@ -7,7 +7,7 @@
 
 == Synopses
 
-Declared in `&lt;space&sol;Network.hpp&gt;`
+Declared in `&lt;space/Network.hpp&gt;`
 
 Adds connection between two nodes. Added node won&apos;t have any additional attributes. If the network is undirected, edge from the second node to the first will also be added. If any of the given nodes does not exist in the network, it will be added.
 

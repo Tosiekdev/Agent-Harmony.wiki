@@ -7,7 +7,7 @@ Gets all agents present at the given position. Returns empty vector if there is 
 
 == Synopses
 
-Declared in `&lt;space&sol;MultiagentField.hpp&gt;`
+Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 Gets all agents present at the given position. Returns empty vector if there is no agent at given position.
 

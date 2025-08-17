@@ -7,7 +7,7 @@ Adds given node to the network, without connecting it to any other node. If node
 
 == Synopsis
 
-Declared in `&lt;space&sol;Network.hpp&gt;`
+Declared in `&lt;space/Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
