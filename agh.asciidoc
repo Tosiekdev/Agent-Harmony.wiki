@@ -4,9 +4,7 @@
 |===
 | Name
 | Description
-| xref:agh/ContinuousSpace-03.asciidoc[`ContinuousSpace`] 
-| Representation of two-dimensional continuous field.
-| xref:agh/ContinuousSpace-04.adoc[`ContinuousSpace`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[`ContinuousSpace`] 
 | Representation of two-dimensional continuous field.
 | xref:agh/Edge.adoc[`Edge`] 
 | 
