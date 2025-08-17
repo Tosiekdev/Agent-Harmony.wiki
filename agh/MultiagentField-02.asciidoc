@@ -3,7 +3,7 @@
 :relfileprefix: ../
 :mrdocs:
 
-Representation of two&hyphen;dimensional grid. It allows storage of the multiple agents in one cell.
+Representation of two-dimensional grid. It allows storage of the multiple agents in one cell.
 
 == Synopsis
 

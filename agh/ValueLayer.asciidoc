@@ -3,7 +3,7 @@
 :relfileprefix: ../
 :mrdocs:
 
-Represents two&hyphen;dimensional grid for storing space attributes. It poses two arrays&colon; one to modify values, and the second one to read them.
+Represents two-dimensional grid for storing space attributes. It poses two arrays&colon; one to modify values, and the second one to read them.
 
 == Synopsis
 
