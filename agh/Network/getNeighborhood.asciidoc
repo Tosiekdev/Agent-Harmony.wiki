@@ -14,7 +14,7 @@ Declared in `&lt;space/Network.hpp&gt;`
 std::vector&lt;xref:agh/Network/NodeIter.adoc[NodeIter]&gt;
 getNeighborhood(
     N const& node,
-    size&lowbar;t radius = 1,
+    size_t radius = 1,
     bool center = false);
 ----
 

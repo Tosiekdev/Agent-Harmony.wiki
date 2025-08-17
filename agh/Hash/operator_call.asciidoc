@@ -9,7 +9,7 @@ Declared in `&lt;space/../utilities/Hash.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-size&lowbar;t
+size_t
 operator()(std::list&lt;N&gt;::iterator const& n) const noexcept;
 ----
 

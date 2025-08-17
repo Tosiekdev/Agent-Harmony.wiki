@@ -15,7 +15,7 @@ explicit
 MultiagentField(
     int const pWidth,
     int const pHeight,
-    size&lowbar;t reservation,
+    size_t reservation,
     bool const torus = false);
 ----
 

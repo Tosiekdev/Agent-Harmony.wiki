@@ -12,7 +12,7 @@ Declared in `&lt;space/MultiagentField.hpp&gt;`
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 &lsqb;&lsqb;nodiscard&rsqb;&rsqb;
-size&lowbar;t
+size_t
 agentCount(Point p) const;
 ----
 

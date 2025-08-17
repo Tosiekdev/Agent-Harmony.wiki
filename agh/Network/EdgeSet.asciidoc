@@ -11,7 +11,7 @@ Declared in `&lt;space/Network.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-using EdgeSet = std::unordered&lowbar;set&lt;xref:agh/Network/EdgeT.adoc[EdgeT]&gt;;
+using EdgeSet = std::unordered_set&lt;xref:agh/Network/EdgeT.adoc[EdgeT]&gt;;
 ----
 
 

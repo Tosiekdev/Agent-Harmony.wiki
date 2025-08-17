@@ -12,7 +12,7 @@ Declared in `&lt;space/Edge.hpp&gt;`
 template&lt;
     Node N,
     Label L&gt;
-requires std&colon;&colon;equality&lowbar;comparable&lt;N&gt; &amp;&amp; std&colon;&colon;equality&lowbar;comparable&lt;L&gt;
+requires std&colon;&colon;equality_comparable&lt;N&gt; &amp;&amp; std&colon;&colon;equality_comparable&lt;L&gt;
 struct Edge;
 ----
 

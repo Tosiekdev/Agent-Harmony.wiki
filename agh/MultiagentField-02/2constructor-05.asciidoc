@@ -32,7 +32,7 @@ explicit
 xref:agh/MultiagentField-02/2constructor-08.adoc[MultiagentField](
     int const pWidth,
     int const pHeight,
-    size&lowbar;t reservation,
+    size_t reservation,
     bool const torus = false);
 ----
 
