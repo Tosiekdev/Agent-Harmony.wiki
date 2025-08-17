@@ -1,1 +1,1 @@
-Welcome to the Agent-Harmony wiki!
+All functionalities are stored in the namespace xref:agh/ContinuousSpace-03.adoc[`agh`] 
