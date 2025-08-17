@@ -5,9 +5,9 @@
 | Name
 | Description
 | xref:agh/ContinuousSpace-03.asciidoc[`ContinuousSpace`] 
-| Representation of two&hyphen;dimensional continuous field&period;
+| Representation of two-dimensional continuous field.
 | xref:agh/ContinuousSpace-04.adoc[`ContinuousSpace`] 
-| Representation of two&hyphen;dimensional continuous field&period;
+| Representation of two-dimensional continuous field.
 | xref:agh/Edge.adoc[`Edge`] 
 | 
 | xref:agh/EdgeOptions.adoc[`EdgeOptions`] 
@@ -15,13 +15,13 @@
 | xref:agh/Hash.adoc[`Hash`] 
 | 
 | xref:agh/MultiagentField-02.adoc[`MultiagentField`] 
-| Representation of two&hyphen;dimensional grid&period; It allows storage of the multiple agents in one cell&period;
+| Representation of two-dimensional grid. It allows storage of the multiple agents in one cell.
 | xref:agh/MultiagentField-03.adoc[`MultiagentField`] 
-| Representation of two&hyphen;dimensional grid&period; It allows storage of the multiple agents in one cell&period;
+| Representation of two-dimensional grid. It allows storage of the multiple agents in one cell.
 | xref:agh/Network.adoc[`Network`] 
-| Class template which aims to represent graphs&period; Both directed and undirected&period; It imposes only small requirements for the type of nodes and type of edges&apos; labels&period; If there is more than one connection between two nodes, then they have to have different label&period;
+| Class template which aims to represent graphs. Both directed and undirected. It imposes only small requirements for the type of nodes and type of edges&apos; labels. If there is more than one connection between two nodes, then they have to have different label.
 | xref:agh/ValueLayer.adoc[`ValueLayer`] 
-| Represents two&hyphen;dimensional grid for storing space attributes&period; It poses two arrays&colon; one to modify values, and the second one to read them&period;
+| Represents two-dimensional grid for storing space attributes. It poses two arrays&colon; one to modify values, and the second one to read them.
 | xref:agh/IntValueLayer.adoc[`IntValueLayer`] 
 | 
 | xref:agh/RealValueLayer.adoc[`RealValueLayer`] 
