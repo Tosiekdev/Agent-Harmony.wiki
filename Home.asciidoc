@@ -1,1 +1,1 @@
-All functionalities are stored in the namespace #https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[`agh`]#
+All functionalities are stored in the namespace https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[agh].
