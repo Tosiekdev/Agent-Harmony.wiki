@@ -1,8 +1,4 @@
-[#agh-Network-addEdge-08]
 = xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::addEdge
-:relfileprefix: ../../
-:mrdocs:
-
 `addEdge` overloads
 
 == Synopses
