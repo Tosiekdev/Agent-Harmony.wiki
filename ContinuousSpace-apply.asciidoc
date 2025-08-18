@@ -1,7 +1,4 @@
-[#agh-ContinuousSpace-03-apply]
-= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::apply
-:relfileprefix: ../../
-:mrdocs:
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[agh]::link:https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::apply
 
 Calls specified function for every agent on the field.
 
