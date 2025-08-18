@@ -40,7 +40,7 @@ class MultiagentField;
 | Adds agent on the field at specified position.It sets pos attribute of the added agent to the specified position.
 | https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-agentCount[`agentCount`] 
 | Get agent count at the given position.
-| xref:agh/MultiagentField-02/apply.adoc[`apply`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-apply[`apply`] 
 | Calls specified function for every agent on the grid.
 | xref:agh/MultiagentField-02/getAgents-02.adoc[`getAgents`] 
 | Gets all agents present at the given position. Returns empty vector if there is no agent at given position.
