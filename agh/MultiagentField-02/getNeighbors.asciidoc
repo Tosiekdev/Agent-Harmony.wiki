@@ -11,7 +11,7 @@ Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+[[nodiscard]]
 std::vector&lt;xref:agh/MultiagentField-02.adoc[MultiagentField]&lt;Agents...&gt;::xref:agh/MultiagentField-02/AgentT.adoc[AgentT]&gt;
 getNeighbors(
     Point pos,

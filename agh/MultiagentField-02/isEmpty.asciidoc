@@ -11,7 +11,7 @@ Declared in `&lt;space/MultiagentField.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+[[nodiscard]]
 bool
 isEmpty(Point p) const;
 ----
