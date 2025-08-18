@@ -31,7 +31,7 @@ class ContinuousSpace;
 | Creates empty space that has specified attributes.
 | https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-addAgent[`addAgent`] 
 | Adds agent on the field at specified position. It sets pos attribute of the added agent to the specified position.
-| xref:agh/ContinuousSpace-03/agentCount.adoc[`agentCount`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-agentCount[`agentCount`] 
 | Get agent count at the given position.
 | xref:agh/ContinuousSpace-03/apply.adoc[`apply`] 
 | Calls specified function for every agent on the field.
