@@ -1,5 +1,5 @@
 [#agh-ContinuousSpace-03-addAgent]
-= https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[agh]::(https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace)[ContinuousSpace]::addAgent
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[agh]::link:https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::addAgent
 :relfileprefix: ../../
 :mrdocs:
 
