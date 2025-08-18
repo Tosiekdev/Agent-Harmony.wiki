@@ -18,7 +18,7 @@ class ContinuousSpace;
 | Name
 | https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-AgentT[`AgentT`] 
 | https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-GridT[`GridT`] 
-| xref:agh/ContinuousSpace-03/SquareT.adoc[`SquareT`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-SquareT[`SquareT`] 
 |===
 
 == Member Functions
