@@ -1,5 +1,5 @@
 [#agh-ContinuousSpace-03-SquareT]
-= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::SquareT
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::SquareT
 :relfileprefix: ../../
 :mrdocs:
 
