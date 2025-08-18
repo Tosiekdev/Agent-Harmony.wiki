@@ -34,7 +34,7 @@ class MultiagentField;
 |===
 | Name
 | Description
-| xref:agh/MultiagentField-02/2constructor-05.adoc[`MultiagentField`]         [.small]#[constructor]#
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-constructors[`MultiagentField`]         [.small]#[constructor]#
 | Constructors
 | xref:agh/MultiagentField-02/addAgent.adoc[`addAgent`] 
 | Adds agent on the field at specified position.It sets pos attribute of the added agent to the specified position.
