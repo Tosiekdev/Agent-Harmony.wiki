@@ -8,7 +8,7 @@ Declared in `&lt;space/ContinuousSpace.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+[[nodiscard]]
 size_t
 agentCount(RealPoint p) const;
 ----

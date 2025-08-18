@@ -11,7 +11,7 @@ Declared in `&lt;space/ValueLayer.hpp&gt;`
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
-&lsqb;&lsqb;nodiscard&rsqb;&rsqb;
+[[nodiscard]]
 std::vector&lt;Point&gt;
 getNeighborhood(
     Point pos,
