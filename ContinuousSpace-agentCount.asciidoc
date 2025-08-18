@@ -1,7 +1,4 @@
-[#agh-ContinuousSpace-03-agentCount]
-= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::agentCount
-:relfileprefix: ../../
-:mrdocs:
+= xref:agh.adoc[agh]::link:https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::agentCount
 
 Get agent count at the given position.
 
