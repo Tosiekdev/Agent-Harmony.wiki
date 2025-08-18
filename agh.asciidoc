@@ -12,9 +12,7 @@
 | 
 | xref:agh/Hash.adoc[`Hash`] 
 | 
-| xref:agh/MultiagentField-02.adoc[`MultiagentField`] 
-| Representation of two-dimensional grid. It allows storage of the multiple agents in one cell.
-| xref:agh/MultiagentField-03.adoc[`MultiagentField`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField[`MultiagentField`] 
 | Representation of two-dimensional grid. It allows storage of the multiple agents in one cell.
 | xref:agh/Network.adoc[`Network`] 
 | Class template which aims to represent graphs. Both directed and undirected. It imposes only small requirements for the type of nodes and type of edges&apos; labels. If there is more than one connection between two nodes, then they have to have different label.
