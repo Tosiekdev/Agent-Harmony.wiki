@@ -1,4 +1,5 @@
 = xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::addEdge
+
 `addEdge` overloads
 
 == Synopses
