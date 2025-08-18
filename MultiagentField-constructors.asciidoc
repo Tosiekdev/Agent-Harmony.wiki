@@ -29,14 +29,14 @@ Crates empty grid that has specified attributes. Additionally, it reserves reque
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 explicit
-xref:agh/MultiagentField-02/2constructor-08.adoc[MultiagentField](
+https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-constructor-2[MultiagentField](
     int const pWidth,
     int const pHeight,
     size_t reservation,
     bool const torus = false);
 ----
 
-[.small]#xref:agh/MultiagentField-02/2constructor-08.adoc[_» more..._]#
+[.small]#https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-constructor-2[_» more..._]#
 
 == Parameters
 
