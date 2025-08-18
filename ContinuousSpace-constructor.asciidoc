@@ -1,7 +1,5 @@
 [#agh-ContinuousSpace-03-2constructor]
-= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::ContinuousSpace
-:relfileprefix: ../../
-:mrdocs:
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::ContinuousSpace
 
 Creates empty space that has specified attributes.
 
