@@ -21,7 +21,7 @@ https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-constructor-1[Mu
     bool const torus = false);
 ----
 
-[.small]#xref:agh/MultiagentField-02/2constructor-01.adoc[_» more..._]#
+[.small]#https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-constructor-1[_» more..._]#
 
 Crates empty grid that has specified attributes. Additionally, it reserves requested space for agents per grid.
 
