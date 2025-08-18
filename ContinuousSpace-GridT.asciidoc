@@ -1,7 +1,5 @@
 [#agh-ContinuousSpace-03-GridT]
-= xref:agh.adoc[agh]::xref:agh/ContinuousSpace-03.adoc[ContinuousSpace]::GridT
-:relfileprefix: ../../
-:mrdocs:
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::GridT
 
 == Synopsis
 
