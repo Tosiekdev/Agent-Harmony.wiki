@@ -1,4 +1,3 @@
-[#agh-MultiagentField-02-2constructor-08]
 = xref:agh.adoc[agh]::xref:agh/MultiagentField-02.adoc[MultiagentField]::MultiagentField
 :relfileprefix: ../../
 :mrdocs:
