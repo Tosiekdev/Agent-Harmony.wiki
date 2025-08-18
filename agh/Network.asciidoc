@@ -43,7 +43,7 @@ class Network;
 | Creates new empty network.
 | https://github.com/Tosiekdev/Agent-Harmony/wiki/Network-addEdge[`addEdge`] 
 | `addEdge` overloads
-| xref:agh/Network/addNode.adoc[`addNode`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/Network-addNode[`addNode`] 
 | Adds given node to the network, without connecting it to any other node. If node is already present in the network, reference to the existing object will be returned.
 | xref:agh/Network/deleteNode.adoc[`deleteNode`] 
 | Removes given node from the network. Added node won&apos;t have any attributes.
