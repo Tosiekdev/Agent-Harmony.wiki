@@ -16,7 +16,7 @@ class ContinuousSpace;
 [cols=1]
 |===
 | Name
-| xref:agh/ContinuousSpace-03/AgentT.adoc[`AgentT`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-AgentT[`AgentT`] 
 | xref:agh/ContinuousSpace-03/GridT.adoc[`GridT`] 
 | xref:agh/ContinuousSpace-03/SquareT.adoc[`SquareT`] 
 |===
