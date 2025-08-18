@@ -1,7 +1,4 @@
-[#agh-Network-addEdge-02]
 = xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::addEdge
-:relfileprefix: ../../
-:mrdocs:
 
 Adds connection between two nodes. Added node will have attributes specified in sent EdgeOption object. If the network is undirected, edge from the second node to first, with specified attributes, will also be added. If any of the given nodes does not exist in the network, it will be added.
 
