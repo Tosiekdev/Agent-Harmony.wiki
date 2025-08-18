@@ -22,50 +22,50 @@ https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-1[Edge](
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 explicit
-xref:agh/Edge/2constructor-064.adoc[Edge](
+https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-2[Edge](
     xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
     xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
     xref:agh/EdgeOptions.adoc[EdgeOptions]&lt;L&gt; options);
 ----
 
-[.small]#xref:agh/Edge/2constructor-064.adoc[_» more..._]#
+[.small]#https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-2[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 explicit
-xref:agh/Edge/2constructor-06c.adoc[Edge](
+https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-3[Edge](
     xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
     xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
     double const w);
 ----
 
-[.small]#xref:agh/Edge/2constructor-06c.adoc[_» more..._]#
+[.small]#https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-3[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 explicit
-xref:agh/Edge/2constructor-0b.adoc[Edge](
+https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-4[Edge](
     xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
     xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
     L const& l);
 ----
 
-[.small]#xref:agh/Edge/2constructor-0b.adoc[_» more..._]#
+[.small]#https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-4[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 explicit
-xref:agh/Edge/2constructor-019.adoc[Edge](
+https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-5[Edge](
     xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
     xref:agh/Edge/NodeIter.adoc[NodeIter] toNode,
     L const& l,
     double const w);
 ----
 
-[.small]#xref:agh/Edge/2constructor-019.adoc[_» more..._]#
+[.small]#https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-5[_» more..._]#
 
 
 [.small]#Created with https://www.mrdocs.com[MrDocs]#
