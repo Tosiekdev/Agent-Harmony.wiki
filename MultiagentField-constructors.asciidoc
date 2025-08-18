@@ -15,7 +15,7 @@ Creates empty grid that has specified attributes.
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 explicit
-xref:agh/MultiagentField-02/2constructor-01.adoc[MultiagentField](
+https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-constructor-1[MultiagentField](
     int const pWidth,
     int const pHeight,
     bool const torus = false);
