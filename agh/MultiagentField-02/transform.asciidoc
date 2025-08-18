@@ -12,7 +12,7 @@ Declared in `&lt;space/MultiagentField.hpp&gt;`
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 template&lt;typename F&gt;
-requires (std&colon;&colon;invocable&lt;F, Point, Agents&amp;&gt; &verbar;&verbar; ...)
+requires (std&colon;&colon;invocable&lt;F, Point, Agents&amp;&gt; || ...)
 void
 transform(F&& f);
 ----
