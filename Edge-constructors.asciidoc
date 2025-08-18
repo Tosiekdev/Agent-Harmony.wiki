@@ -11,12 +11,12 @@ Declared in `&lt;space/Edge.hpp&gt;`
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
 ----
 explicit
-xref:agh/Edge/2constructor-0a.adoc[Edge](
+https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-1[Edge](
     xref:agh/Edge/NodeIter.adoc[NodeIter] fromNode,
     xref:agh/Edge/NodeIter.adoc[NodeIter] toNode);
 ----
 
-[.small]#xref:agh/Edge/2constructor-0a.adoc[_» more..._]#
+[.small]#https://github.com/Tosiekdev/Agent-Harmony/wiki/Edge-constructor-1[_» more..._]#
 
 
 [source,cpp,subs="verbatim,replacements,macros,-callouts"]
