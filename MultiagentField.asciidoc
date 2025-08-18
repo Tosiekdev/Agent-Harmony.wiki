@@ -20,7 +20,7 @@ class MultiagentField;
 |===
 | Name
 | Description
-| xref:agh/MultiagentField-02/AgentT.adoc[`AgentT`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-AgentT[`AgentT`] 
 | Type of the stored agent.
 | xref:agh/MultiagentField-02/GridT.adoc[`GridT`] 
 | Type of the grid.
