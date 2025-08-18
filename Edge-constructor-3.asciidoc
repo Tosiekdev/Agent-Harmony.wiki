@@ -1,4 +1,3 @@
-[#agh-Edge-2constructor-06c]
 = xref:agh.adoc[agh]::xref:agh/Edge.adoc[Edge]::Edge
 :relfileprefix: ../../
 :mrdocs:
