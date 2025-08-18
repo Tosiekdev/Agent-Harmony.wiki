@@ -36,7 +36,7 @@ class MultiagentField;
 | Description
 | https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-constructors[`MultiagentField`]         [.small]#[constructor]#
 | Constructors
-| xref:agh/MultiagentField-02/addAgent.adoc[`addAgent`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/MultiagentField-addAgent[`addAgent`] 
 | Adds agent on the field at specified position.It sets pos attribute of the added agent to the specified position.
 | xref:agh/MultiagentField-02/agentCount.adoc[`agentCount`] 
 | Get agent count at the given position.
