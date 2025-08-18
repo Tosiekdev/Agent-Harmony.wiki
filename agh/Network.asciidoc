@@ -41,7 +41,7 @@ class Network;
 | Description
 | xref:agh/Network/2constructor.adoc[`Network`]         [.small]#[constructor]#
 | Creates new empty network.
-| xref:agh/Network/addEdge-08.adoc[`addEdge`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/Network-addEdge[`addEdge`] 
 | `addEdge` overloads
 | xref:agh/Network/addNode.adoc[`addNode`] 
 | Adds given node to the network, without connecting it to any other node. If node is already present in the network, reference to the existing object will be returned.
