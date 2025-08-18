@@ -1,7 +1,4 @@
-[#agh-Network-addNode]
 = xref:agh.adoc[agh]::xref:agh/Network.adoc[Network]::addNode
-:relfileprefix: ../../
-:mrdocs:
 
 Adds given node to the network, without connecting it to any other node. If node is already present in the network, reference to the existing object will be returned.
 
