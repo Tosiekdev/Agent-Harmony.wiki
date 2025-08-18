@@ -1,4 +1,4 @@
-= xref:agh.adoc[agh]::link:https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::agentCount
+= https://github.com/Tosiekdev/Agent-Harmony/wiki/agh[agh]::link:https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace[ContinuousSpace]::agentCount
 
 Get agent count at the given position.
 
