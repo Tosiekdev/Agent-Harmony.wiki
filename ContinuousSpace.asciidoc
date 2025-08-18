@@ -33,7 +33,7 @@ class ContinuousSpace;
 | Adds agent on the field at specified position. It sets pos attribute of the added agent to the specified position.
 | https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-agentCount[`agentCount`] 
 | Get agent count at the given position.
-| https://github.com/Tosiekdev/Agent-Harmony/wiki/apply[`apply`] 
+| https://github.com/Tosiekdev/Agent-Harmony/wiki/ContinuousSpace-apply[`apply`] 
 | Calls specified function for every agent on the field.
 | xref:agh/ContinuousSpace-03/getHeight.adoc[`getHeight`] 
 | Gets height of the grid. Equivalent to the first y coordinate which is out of bound.
